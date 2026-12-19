@@ -1,0 +1,17 @@
+node_modules/
+private/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.log
+*.mp4
+test/sandbox-*/
+*.key
+*.keyinfo
+*.m3u8
+media/
+keys/
+coverage/
+test-results/
+.DS_Store
