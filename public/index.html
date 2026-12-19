@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SKOption · Market education</title>
+  <meta name="description" content="Explore two self-paced courses on market fundamentals and risk. Get 30 days of access per course.">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/mark.svg">
+</head>
+<body>
+<header class="top">
+  <div class="wrap row">
+    <a class="brand" href="/"><img src="/mark.svg" width="36" height="36" alt="">SKOption</a>
+    <nav aria-label="Main">
+      <a href="#courses">Courses</a><a href="#guide">How it works</a>
+      <button class="btn compact" id="account">Sign in <span aria-hidden="true">↗</span></button>
+    </nav>
+  </div>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="land" aria-hidden="true"><svg id="terrain" viewBox="0 0 870 530" preserveAspectRatio="xMidYMax meet"></svg></div>
+    <div class="wrap intro">
+      <div class="kicker"><i></i> Self-paced courses</div>
+      <h1>Understand how<br>markets <em>move.</em></h1>
+      <p>Start with the fundamentals of financial markets. Build your understanding of risk, one concept at a time.</p>
+      <a class="btn" href="#courses">Explore courses <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+  <section class="wrap block" id="courses">
+    <div class="section-title"><div><div class="kicker">Course library</div><h2>Choose your course</h2></div><p>One recorded lesson per course<br>30 days to watch at your pace</p></div>
+    <div class="grid" id="catalog" aria-live="polite"><p>Loading courses…</p></div>
+  </section>
+  <section id="guide" class="guide"><div class="wrap block">
+    <div class="kicker">How it works</div><h2>From enquiry to first lesson</h2>
+    <div class="steps">
+      <div><b>01</b><h3>Tell us you’re interested</h3><p>Leave your details under the course you want. No account is needed.</p></div>
+      <div><b>02</b><h3>Confirm your place</h3><p>Our team will contact you to confirm the fee and payment, then share your sign-in details directly.</p></div>
+      <div><b>03</b><h3>Watch for 30 days</h3><p>Access begins at midnight in India the day after approval. Sign in on your phone or computer to get started.</p></div>
+    </div>
+  </div></section>
+</main>
+<main class="wrap block" id="portal" hidden>
+  <div class="row"><div><div class="kicker" id="role"></div><h2 id="greeting"></h2></div><button class="quiet" id="logout">Sign out</button></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="panel"></div>
+</main>
+<footer class="wrap row"><a href="/" class="brand"><img src="/mark.svg" alt="" width="27" height="27">SKOption</a><p>For education only. No investment advice or trade calls.</p></footer>
+<dialog id="signin" aria-labelledby="login-title">
+  <button class="close" aria-label="Close" data-close>×</button>
+  <div class="kicker">SKOption</div><h2 id="login-title">Welcome back</h2>
+  <form id="login">
+    <label>Email or username<input name="email" autocomplete="username" required maxlength="160"></label>
+    <label>Password<input type="password" name="password" autocomplete="current-password" required maxlength="128"></label>
+    <button class="btn">Sign in <span>→</span></button>
+    <div role="alert"></div>
+  </form>
+  <p>Use the details shared by your course administrator. Contact them directly for a password reset.</p>
+</dialog>
+<dialog id="manage"><button class="close" aria-label="Close" data-close>×</button><div id="details"></div></dialog>
+<dialog id="watch" aria-label="Course video">
+  <div class="row"><strong id="lessonTitle"></strong><button class="quiet" data-close>Close lesson ×</button></div>
+  <div id="player"></div><p id="playNotice" role="status"></p>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<script src="/landscape.js"></script>
+<script src="/vendor/hls.js" defer></script>
+<script type="module" src="/app.js"></script>
+</body></html>
